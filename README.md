@@ -1,7 +1,3 @@
-# AIChallenge-2
-Here’s a more “GitHub-ready” version with a simple **Table of Contents**, but your actual challenge content is kept exactly the same (wording + structure). I only added the ToC and some separators.
-
-You can paste this directly into `README.md`:
 
 ````markdown
 # Langflow AI Engineer Basic Challenge 2 — Image Generation Node
@@ -352,7 +348,3 @@ to show client-side error handling.
 * Browse existing components for patterns (e.g., `src/lfx/src/lfx/components/jigsawstack/image_generation.py`).
 * Keep API keys out of commits; rely on env vars.
 
-```
-
-If you want, next step I can help you add a tiny “Getting Started” section *above* all of this (like badges, repo links, etc.) without touching the challenge text itself.
-```
